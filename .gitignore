@@ -1,0 +1,5 @@
+node_modules/
+snake.db
+snake.db-shm
+snake.db-wal
+.DS_Store
